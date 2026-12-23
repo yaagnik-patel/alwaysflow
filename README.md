@@ -7,10 +7,6 @@
     <img src="https://img.shields.io/badge/Windows-Electron_%2B_Python-0078D4?style=for-the-badge" alt="Windows Electron + Python">
     <img src="https://img.shields.io/badge/macOS_%26_Linux-Supported-1e293b?style=for-the-badge" alt="macOS and Linux">
   </p>
-
-  <p>
-    <img src="assets/alwaysflow_orb_preview.png" alt="AlwaysFlow Floating Breathing Mascot Orb" width="110" />
-  </p>
 </div>
 
 ---
