@@ -1,16 +1,15 @@
 <div align="center">
-  <img src="assets/alwaysflow_logo.png" alt="AlwaysFlow Mascot" width="140" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="assets/alwaysflow_orb_preview.png" alt="AlwaysFlow Floating Breathing Mascot Orb" width="132" />
+  <img src="assets/alwaysflow_hero_banner.png" alt="AlwaysFlow Mascot and Floating Prism Pill Hero Banner" width="100%" />
 
-  <h1>AlwaysFlow</h1>
-  <p><b>Floating AI desktop companion that sees your screen, hears your voice, and acts across your computer.</b></p>
-
-  <p>
+  <p align="center">
     <a href="SETUP.md"><img src="https://img.shields.io/badge/Setup-Human_%26_AI_Agent-22d3ee?style=for-the-badge" alt="Setup Guide"></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-a855f7?style=for-the-badge" alt="MIT License"></a>
     <img src="https://img.shields.io/badge/Windows-Electron_%2B_Python-0078D4?style=for-the-badge" alt="Windows Electron + Python">
     <img src="https://img.shields.io/badge/macOS_%26_Linux-Supported-1e293b?style=for-the-badge" alt="macOS and Linux">
+  </p>
+
+  <p>
+    <img src="assets/alwaysflow_orb_preview.png" alt="AlwaysFlow Floating Breathing Mascot Orb" width="110" />
   </p>
 </div>
 
