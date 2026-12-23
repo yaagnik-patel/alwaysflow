@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/alwaysflow_hero_banner.png" alt="AlwaysFlow Mascot and Floating Prism Pill Hero Banner" width="100%" />
+  <img src="assets/alwaysflow_hero.gif" alt="AlwaysFlow Animated Mascot and Floating Prism Pill" width="100%" />
 
   <p align="center">
     <a href="SETUP.md"><img src="https://img.shields.io/badge/Setup-Human_%26_AI_Agent-22d3ee?style=for-the-badge" alt="Setup Guide"></a>
