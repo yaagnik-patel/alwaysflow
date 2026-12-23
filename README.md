@@ -30,12 +30,21 @@
 - **Touch Arrow Overlay & Windows UI Automation (`#N` Targeting)**
   - Draws a crisp non-intrusive visual arrow overlay showing where AlwaysFlow clicks or types.
   - Queries Windows UI Automation + Chromium DOM (`UIA_DOCUMENT`) directly so vision models target exact `#N` buttons, fields, and webpage links reliably across Chrome, Edge, desktop apps, and Electron windows—while masking password fields automatically (`role: "password"`).
+
+<div align="center">
+  <img src="assets/alwaysflow_pill_to_orb.gif" alt="AlwaysFlow Pill morphing into Floating Orb and clicking UIA #1 target with Touch Arrow" width="760" />
+</div>
+
 - **Auto-Free Rotation & Token Optimizer (`Eco`)**
   - Built-in **Auto Free** mode rotates cleanly through `:free` OpenRouter vision models on HTTP `429`, `402` (insufficient credits), or `502`/`503` provider errors so tasks keep moving.
   - **Eco Token Saver** cuts input tokens by ~55% using adaptive `1024px` frames, 75-element filtering, compact prompts, and OpenRouter/Anthropic/Gemini prompt caching (`cache_control: ephemeral`).
 - **3-Step Onboarding & Live API Dashboard**
   - First-launch **Onboarding Wizard** lets you choose **Auto Free (`$0`)**, **Fast Paid APIs**, or **100% Offline Ollama**, and saves keys safely to your local Windows Environment (`HKCU\Environment` — never committed to Git).
   - **Dashboard** shows active vendor/model, Free vs. Paid pricing (`$/1M`), live OpenRouter daily free quota/USD credits, run history, tokens saved, and one-click model switching.
+
+<div align="center">
+  <img src="assets/alwaysflow_dashboard_anim.gif" alt="AlwaysFlow Eco Token Saver and Auto-Free Failover Live Dashboard" width="760" />
+</div>
 
 ---
 
