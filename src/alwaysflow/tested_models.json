@@ -1,0 +1,8 @@
+{
+  "about": "Models that passed the AlwaysFlow benchmark. alwaysflow models marks them 'tested with AlwaysFlow'. Add an id only after it passes the benchmark.",
+  "updated": "2026-12-15",
+  "models": {
+    "openrouter": [],
+    "vercel": []
+  }
+}

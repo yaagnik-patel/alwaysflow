@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yaagnik-patel.github.io/alwaysflow/sitemap.xml
