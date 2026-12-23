@@ -11,15 +11,28 @@
 
 ---
 
-**AlwaysFlow** is an open-source, model-agnostic desktop computer-use agent built around a calm, floating **Prism Search Pill** and a **Liquid Breathing Mascot Orb**. Type a task or speak into the mic — AlwaysFlow morphs into its floating mascot while executing, shows a **live visual pointer arrow** where it interacts, targets real OS & browser UI elements via **Windows UI Automation**, and lets you pause, resume, switch models, or track token spend anytime.
+**AlwaysFlow** is a free, open-source (MIT) **alternative to OpenAI Skydive** built around a calm, floating **Prism Search Pill** and a **Liquid Breathing Mascot Orb**. Type a task or speak into the mic — AlwaysFlow morphs into its floating mascot while executing, shows a **live visual pointer arrow** where it interacts, targets real OS & browser UI elements via **Windows UI Automation**, and works with any AI model (OpenRouter `$0` Auto-Free, Claude, Gemini, OpenAI, or local Ollama).
 
 > **Set up in 1 step with an AI Agent (or manually):** Open **[SETUP.md](SETUP.md)** and hand it to Antigravity, Cursor, Claude Code, Codex, or follow the 5-minute steps yourself.
 
 ---
 
-## What is AlwaysFlow?
+## What is AlwaysFlow? (Open-Source Alternative to OpenAI Skydive)
 
-AlwaysFlow is a free, MIT-licensed voice and screen desktop automation agent for Windows, macOS, and Linux. Unlike cloud-locked assistants or scripts that blindly guess screen coordinates, AlwaysFlow reads live native UI controls and Chromium webpage DOM elements (`#N` targeting) via Windows UI Automation while automatically stripping password fields (`role: "password"`). It pairs an Electron + React + Tailwind Floating Prism Pill (auto-collapsing into a breathing mascot orb after 5 seconds idle) with an **Eco Token Saver** that cuts prompt size by roughly 55%, ephemeral prompt caching, and **Auto-Free OpenRouter failover** (`429`, `402`, `503`) so workflows keep running at `$0` or with local Ollama models.
+AlwaysFlow is an open-source, MIT-licensed desktop voice and screen automation agent for **Windows, macOS, and Linux** — designed as a model-agnostic, `$0`-friendly alternative to OpenAI Skydive (which launched locked to macOS + OpenAI paid plans). Unlike tools that lock you to one vendor or blindly guess screen coordinates, AlwaysFlow reads live native UI controls and Chromium webpage DOM elements (`#N` targeting) via Windows UI Automation while automatically masking password fields (`role: "password"`). It pairs an Electron + React + Tailwind Floating Prism Pill (auto-collapsing into a breathing mascot orb after 5 seconds idle) with an **Eco Token Saver** that cuts prompt tokens by ~55%, ephemeral prompt caching, and **Auto-Free OpenRouter failover** (`429`, `402`, `503`) so workflows keep running free or completely offline with Ollama.
+
+---
+
+## AlwaysFlow vs OpenAI Skydive
+
+| Feature | AlwaysFlow (Open Source) | OpenAI Skydive |
+| --- | --- | --- |
+| **Platforms** | **Windows** (Electron + UIA), macOS, Linux | macOS-first at launch (Windows pending) |
+| **License & Price** | **Free / MIT Open Source** (`$0` with Auto-Free or Ollama) | Closed-source, requires `$100+/mo` ChatGPT Pro or Business Premium |
+| **Supported Models** | **Any model:** OpenRouter `:free`, Gemini, Claude, OpenAI, **Ollama Local** | OpenAI models only |
+| **Floating UI** | **Prism Search Pill** + **Breathing Mascot Orb** + Touch Arrow | Desktop overlay |
+| **Token Optimization** | **Eco Token Saver** (~55% fewer tokens) + 429/402 Auto-Free rotation | Managed cloud usage |
+| **Privacy & Control** | UIA password stripping, local OS env keys, offline Ollama mode | Cloud OpenAI account required |
 
 ---
 
@@ -161,6 +174,9 @@ alwaysflow/
 ---
 
 ## Frequently Asked Questions (FAQ)
+
+### What is the best free open-source alternative to OpenAI Skydive on Windows?
+**AlwaysFlow** is a free, MIT-licensed open-source alternative to OpenAI Skydive that runs natively on Windows (with an Electron Floating Prism Pill, Windows UI Automation `#N` element targeting, Touch Arrow overlay, and offline voice-to-textbox), as well as macOS and Linux — with support for `$0` OpenRouter free vision models and local Ollama models.
 
 ### How do I run AlwaysFlow for free without paying API fees?
 Click the **`FREE`** chip inside the Floating Prism Pill (or enable **Auto Free** in the Onboarding Wizard / Dashboard). AlwaysFlow automatically uses `$0` OpenRouter `:free` vision models and rotates to backup `:free` models if one hits a `429` rate limit. You can also run 100% offline with Ollama (`ollama:qwen2.5vl:7b`).

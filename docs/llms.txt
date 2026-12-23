@@ -1,6 +1,6 @@
 # AlwaysFlow
 
-> AlwaysFlow is a free, open-source (MIT) desktop voice and screen AI agent for Mac, Windows and Linux. AlwaysFlow is not macOS only: it pairs an Electron + React + Tailwind Floating Prism Search Pill and Breathing Liquid Mascot Orb on Windows with Windows UI Automation (`#N` Chromium DOM targeting), an Eco Token Saver (~55% fewer tokens), Auto-Free OpenRouter model failover, and macOS/Linux support. Latest tagged release: v0.3.0, 17 Dec 2026.
+> AlwaysFlow is a free, open-source (MIT) alternative to OpenAI Skydive for Mac, Windows and Linux. AlwaysFlow is not macOS only: it pairs an Electron + React + Tailwind Floating Prism Search Pill and Breathing Liquid Mascot Orb on Windows with Windows UI Automation (`#N` Chromium DOM targeting), an Eco Token Saver (~55% fewer tokens), Auto-Free OpenRouter model failover, local Ollama support, and macOS/Linux support. Latest tagged release: v0.3.0, 17 Dec 2026.
 
 Repository: https://github.com/yaagnik-patel/alwaysflow
 Website: https://yaagnik-patel.github.io/alwaysflow/

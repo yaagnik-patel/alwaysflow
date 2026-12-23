@@ -2,6 +2,7 @@
 
 **Repository:** https://github.com/yaagnik-patel/alwaysflow  
 **Website:** https://yaagnik-patel.github.io/alwaysflow/  
+**Primary Search Position:** Free, Open-Source Alternative to OpenAI Skydive (Windows, macOS, Linux)  
 **Audit & Optimization Date:** 2026-12-24  
 
 ---
