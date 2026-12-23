@@ -23,6 +23,8 @@ export default function PillView({
   const [histIdx, setHistIdx] = useState(-1);
   const [showDrawer, setShowDrawer] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [hovered, setHovered] = useState(false);
+  const [activityTick, setActivityTick] = useState(0);
   const inputRef = useRef(null);
   const dragRef = useRef({ down: false, sx: 0, sy: 0, moved: false });
 
@@ -35,6 +37,16 @@ export default function PillView({
     : running && state?.status_text
       ? state.status_text
       : state?.last_message || '';
+
+  const bumpActivity = () => setActivityTick((n) => n + 1);
+
+  useEffect(() => {
+    if (running || recording || isAsk || hovered || input.trim()) return;
+    const timer = setTimeout(() => {
+      onCollapseOrb?.();
+    }, 5000);
+    return () => clearTimeout(timer);
+  }, [running, recording, isAsk, hovered, input, activityTick, onCollapseOrb]);
 
   useEffect(() => {
     if (message) {
@@ -151,7 +163,19 @@ export default function PillView({
   const isActive = running || recording;
 
   return (
-    <div className="w-[420px] px-2 pt-2 pb-2 box-border select-none">
+    <div
+      onMouseEnter={() => {
+        setHovered(true);
+        bumpActivity();
+      }}
+      onMouseLeave={() => {
+        setHovered(false);
+        bumpActivity();
+      }}
+      onPointerDown={bumpActivity}
+      onKeyDown={bumpActivity}
+      className="w-[420px] px-2 pt-2 pb-2 box-border select-none"
+    >
       {/* Unique AlwaysFlow Iridescent Liquid-Prism Capsule matching mascot gradient (coral -> violet -> cyan) */}
       <div
         className={`relative rounded-full p-[1.75px] transition-all duration-300 ${

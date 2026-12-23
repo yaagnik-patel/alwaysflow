@@ -17,6 +17,12 @@
 
 ---
 
+## What is AlwaysFlow?
+
+AlwaysFlow is a free, MIT-licensed voice and screen desktop automation agent for Windows, macOS, and Linux. Unlike cloud-locked assistants or scripts that blindly guess screen coordinates, AlwaysFlow reads live native UI controls and Chromium webpage DOM elements (`#N` targeting) via Windows UI Automation while automatically stripping password fields (`role: "password"`). It pairs an Electron + React + Tailwind Floating Prism Pill (auto-collapsing into a breathing mascot orb after 5 seconds idle) with an **Eco Token Saver** that cuts prompt size by roughly 55%, ephemeral prompt caching, and **Auto-Free OpenRouter failover** (`429`, `402`, `503`) so workflows keep running at `$0` or with local Ollama models.
+
+---
+
 ## Highlights
 
 - **Floating Prism Search Pill (Electron + React + Tailwind)**
@@ -143,6 +149,36 @@ alwaysflow/
 
 ---
 
+## How Does AlwaysFlow Cut Token Costs & Switch Free Models?
+
+| Mode / Feature | Frame & UI Scan Budget | API Cost / Fallback Behavior | Best For |
+| --- | --- | --- | --- |
+| **Auto Free (`$0`)** | 1024px adaptive + 75 UIA elements | Automatically rotates OpenRouter `:free` vision models on `429` / `402` / `503` | Everyday tasks at zero cost |
+| **Eco Token Saver (`ON`)** | Compact prompt + 5-turn window + caching | Cuts input tokens by ~55% with Anthropic/Gemini prompt caching | Maximum speed & minimal spend |
+| **Ollama Local (`$0`)** | Runs against local `127.0.0.1:11434` | 100% offline (`ollama:qwen2.5vl:7b`), zero external network egress | Strict offline privacy |
+| **Full / Unthrottled** | >=1280px frames + 150 UIA elements | Paid APIs with automatic `:free` safety fallback on credit limit (`402`) | Dense UI layouts |
+
+---
+
+## Frequently Asked Questions (FAQ)
+
+### How do I run AlwaysFlow for free without paying API fees?
+Click the **`FREE`** chip inside the Floating Prism Pill (or enable **Auto Free** in the Onboarding Wizard / Dashboard). AlwaysFlow automatically uses `$0` OpenRouter `:free` vision models and rotates to backup `:free` models if one hits a `429` rate limit. You can also run 100% offline with Ollama (`ollama:qwen2.5vl:7b`).
+
+### Does AlwaysFlow protect passwords and API keys?
+Yes. Windows UI Automation marks password inputs as `role: "password"` with blank text, API keys stay inside OS environment variables (`HKCU\Environment` on Windows) rather than repository files, and `.gitignore` excludes `.env`, `runs/`, and local preferences.
+
+### How can an AI coding agent set up AlwaysFlow for me?
+Hand **[SETUP.md](SETUP.md)** to Antigravity, Cursor, Claude Code, or Codex — it contains a copy-paste prompt and verified build steps for `.venv`, `alwaysflow-ui`, and `pytest`.
+
+### How do developers contribute to AlwaysFlow?
+1. **Fork** [yaagnik-patel/alwaysflow](https://github.com/yaagnik-patel/alwaysflow) on GitHub.
+2. Create a feature branch (`git checkout -b feat/my-improvement`) and follow **[SETUP.md](SETUP.md)**.
+3. Add or update unit tests and run `pytest` cleanly.
+4. Open a **Pull Request** targeting `main` using [CONTRIBUTING.md](CONTRIBUTING.md) (`main` is protected for maintainer-reviewed merges).
+
+---
+
 ## Contributing
 
-Contributions are welcome! Please read **[CONTRIBUTING.md](CONTRIBUTING.md)** first, run `pytest` on your changes, and open a **Pull Request** targeting `main`. Direct pushes to `main` are restricted to the maintainer.
+Contributions are welcome! Check open issues or pick up UI components, provider adapters, or Windows/macOS/Linux automation improvements via **[CONTRIBUTING.md](CONTRIBUTING.md)**. Please run `pytest` before opening a Pull Request targeting `main`.

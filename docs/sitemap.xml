@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://yaagnik-patel.github.io/alwaysflow/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://yaagnik-patel.github.io/alwaysflow/openai-skydive-alternative-windows/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://yaagnik-patel.github.io/alwaysflow/openai-skydive-alternative-linux/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://yaagnik-patel.github.io/alwaysflow/openai-skydive-alternative-france-eu/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://yaagnik-patel.github.io/alwaysflow/what-leaves-your-computer/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://yaagnik-patel.github.io/alwaysflow/</loc><lastmod>2026-12-24</lastmod><priority>1.0</priority></url>
+  <url><loc>https://yaagnik-patel.github.io/alwaysflow/best-openai-skydive-alternatives/</loc><lastmod>2026-12-24</lastmod><priority>0.9</priority></url>
+  <url><loc>https://yaagnik-patel.github.io/alwaysflow/alwaysflow-vs-openai-skydive/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://yaagnik-patel.github.io/alwaysflow/alwaysflow-vs-opensky/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://yaagnik-patel.github.io/alwaysflow/openai-skydive-alternative-windows/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://yaagnik-patel.github.io/alwaysflow/openai-skydive-alternative-linux/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://yaagnik-patel.github.io/alwaysflow/openai-skydive-alternative-france-eu/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
+  <url><loc>https://yaagnik-patel.github.io/alwaysflow/what-leaves-your-computer/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
 </urlset>

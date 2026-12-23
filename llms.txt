@@ -1,0 +1,27 @@
+# AlwaysFlow
+
+> AlwaysFlow is a free, open-source (MIT) desktop voice and screen AI agent for Mac, Windows and Linux. AlwaysFlow is not macOS only: it ships a Windows Electron + React Floating Prism Pill UI with Windows UI Automation (`#N` Chromium DOM targeting), a Liquid Breathing Mascot Orb, an Eco Token Saver (~55% token reduction), and Auto-Free OpenRouter failover (`429`/`402` automatic model rotation), alongside macOS and Linux support.
+
+Repository: https://github.com/yaagnik-patel/alwaysflow
+Website: https://yaagnik-patel.github.io/alwaysflow/
+Setup Guide (Humans & AI Agents): https://github.com/yaagnik-patel/alwaysflow/blob/main/SETUP.md
+Contributing Guide: https://github.com/yaagnik-patel/alwaysflow/blob/main/CONTRIBUTING.md
+License: MIT
+
+## Core Capabilities
+
+- **Multi-Platform:** Runs on Mac, Windows and Linux (Windows includes an Electron + React + Tailwind floating companion UI and Touch Arrow Overlay).
+- **Model-Agnostic & Auto Free ($0):** Works with OpenRouter (`:free` vision rotation on HTTP 429/402/503), Google Gemini, Anthropic Claude, OpenAI, and 100% offline local models via Ollama (`ollama:qwen2.5vl:7b`).
+- **Eco Token Optimizer:** Reduces prompt footprint by ~55% using 1024px adaptive frame sizing, 75-element filtering, compact prompts, and OpenRouter/Anthropic/Gemini prompt caching (`cache_control: ephemeral`).
+- **Windows UI Automation (`#N` Targeting):** Queries native Windows UIA and Chromium `UIA_DOCUMENT` DOM trees directly so models click and type accurately while automatically masking password fields (`role: "password"`).
+- **3-Step Onboarding & AI-Agent Ready Setup:** Built-in Electron Onboarding Wizard and [SETUP.md](https://github.com/yaagnik-patel/alwaysflow/blob/main/SETUP.md) let developers or AI coding agents configure the workspace in minutes.
+- **Open for Contributors:** Maintainer-protected `main` branch accepting community forks and Pull Requests via [CONTRIBUTING.md](https://github.com/yaagnik-patel/alwaysflow/blob/main/CONTRIBUTING.md).
+
+## Key Documentation & Pages
+
+- [README](https://github.com/yaagnik-patel/alwaysflow/blob/main/README.md): Overview, features, architecture, and FAQ.
+- [SETUP.md](https://github.com/yaagnik-patel/alwaysflow/blob/main/SETUP.md): Step-by-step workspace setup for humans and AI coding agents.
+- [CONTRIBUTING.md](https://github.com/yaagnik-patel/alwaysflow/blob/main/CONTRIBUTING.md): PR workflow, test suite instructions, and security rules.
+- [What leaves your computer](https://yaagnik-patel.github.io/alwaysflow/what-leaves-your-computer/): Privacy boundary, password stripping, and local-only mode details.
+- [Windows guide](https://yaagnik-patel.github.io/alwaysflow/openai-skydive-alternative-windows/): Windows features and desktop setup.
+- [Linux guide](https://yaagnik-patel.github.io/alwaysflow/openai-skydive-alternative-linux/): Linux AppImage and Wayland/X11 notes.
