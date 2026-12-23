@@ -22,6 +22,8 @@
 
 AlwaysFlow is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine. It streams your screen and your voice, starts acting while you are still talking, and hands quick judgments to a fast decision model so the big model only plans.
 
+> **New to this workspace?** See **[SETUP.md](SETUP.md)** — follow the 5-minute manual steps or hand `SETUP.md` directly to any AI coding agent to set up and launch AlwaysFlow automatically.
+
 ## Install
 
 > **Security:** the only official downloads are the release assets at [https://github.com/yaagnik-patel/alwaysflow/releases](https://github.com/yaagnik-patel/alwaysflow/releases) and the one-line installer from [https://yaagnik-patel.github.io/alwaysflow](https://yaagnik-patel.github.io/alwaysflow/) (the `install.sh` command below) or [alwaysflow.run](https://alwaysflow.run). Check each download against the release's `SHA256SUMS` before you install it. Copies of this README elsewhere may point to other files: report a look-alike repo or site in [an issue](https://github.com/yaagnik-patel/alwaysflow/issues).
